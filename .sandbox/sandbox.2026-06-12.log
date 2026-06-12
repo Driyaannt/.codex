@@ -1,0 +1,262 @@
+[2026-06-12 16:20:32.142 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content -Raw 'C:\Users\driya\Downloads\Screenshot 2026-06
+[2026-06-12 16:20:32.143 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content -Raw C:\Users\driya\.codex\config.toml
+[2026-06-12 16:25:37.141 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content -Raw 'C:\Users\driya\Downloads\Screenshot 2026-06
+[2026-06-12 16:25:39.536 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content -Raw C:\Users\driya\.codex\config.toml
+[2026-06-12 16:25:43.892 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content -Raw C:\Users\driya\.codex\config.toml | Select-S
+[2026-06-12 16:25:44.673 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content -Raw C:\Users\driya\.codex\config.toml | Select-S
+[2026-06-12 16:25:49.852 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+@'
+model = "gpt-5.5"
+model_provider = "bluepack"
+model_reason
+[2026-06-12 16:25:50.534 codex.exe] FAILURE: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+@'
+model = "gpt-5.5"
+model_provider = "bluepack"
+model_reason (exit code 1)
+[2026-06-12 16:26:11.305 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content -Raw C:\Users\driya\.codex\config.toml
+[2026-06-12 16:26:11.788 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content -Raw C:\Users\driya\.codex\config.toml
+[2026-06-12 19:28:57.757 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+rg --files .
+[2026-06-12 19:28:57.765 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+rg -n "check-usage|percent_token|token_remaining|token_limit|
+[2026-06-12 19:29:03.818 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+rg --files .
+[2026-06-12 19:29:03.907 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+rg -n "check-usage|percent_token|token_remaining|token_limit|
+[2026-06-12 19:29:09.092 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content src\extension.ts
+[2026-06-12 19:29:09.093 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content package.json
+[2026-06-12 19:29:09.094 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content src\usagePanel.ts
+[2026-06-12 19:29:09.570 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content package.json
+[2026-06-12 19:29:09.602 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content src\extension.ts
+[2026-06-12 19:29:09.625 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content src\usagePanel.ts
+[2026-06-12 19:29:16.567 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content README.md
+[2026-06-12 19:29:16.952 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content README.md
+[2026-06-12 19:29:44.061 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+@'
+*** Begin Patch
+*** Update File: src/usagePanel.ts
+@@
+ exp
+[2026-06-12 19:29:44.507 codex.exe] FAILURE: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+@'
+*** Begin Patch
+*** Update File: src/usagePanel.ts
+@@
+ exp (exit code 1)
+[2026-06-12 19:30:03.647 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+@'
+*** Begin Patch
+*** Update File: src/usagePanel.ts
+@@
+ exp
+[2026-06-12 19:30:04.087 codex.exe] FAILURE: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+@'
+*** Begin Patch
+*** Update File: src/usagePanel.ts
+@@
+ exp (exit code 1)
+[2026-06-12 19:30:24.968 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+$file = 'src\usagePanel.ts';
+$text = Get-Content $file -Raw;
+
+[2026-06-12 19:30:25.342 codex.exe] FAILURE: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+$file = 'src\usagePanel.ts';
+$text = Get-Content $file -Raw;
+ (exit code 1)
+[2026-06-12 19:30:53.604 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+python - <<'PY'
+from pathlib import Path
+p = Path('src/usageP
+[2026-06-12 19:30:53.981 codex.exe] FAILURE: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+python - <<'PY'
+from pathlib import Path
+p = Path('src/usageP (exit code 1)
+[2026-06-12 19:31:13.320 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+$p = 'src\usagePanel.ts'; $text = Get-Content $p -Raw; $text 
+[2026-06-12 19:31:13.742 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+$p = 'src\usagePanel.ts'; $text = Get-Content $p -Raw; $text 
+[2026-06-12 19:31:41.548 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+(Get-Content src\extension.ts -Raw) -replace 'const DEFAULT_C
+[2026-06-12 19:31:42.245 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+(Get-Content src\extension.ts -Raw) -replace 'const DEFAULT_C
+[2026-06-12 19:31:45.332 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+npm run compile
+[2026-06-12 19:32:06.030 codex.exe] FAILURE: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+npm run compile (exit code 1)
+[2026-06-12 19:32:09.351 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content src\usagePanel.ts | Select-Object -First 360
+[2026-06-12 19:32:09.866 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content src\usagePanel.ts | Select-Object -First 360
+[2026-06-12 19:32:35.225 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+@'
+*** Begin Patch
+*** Update File: src/usagePanel.ts
+@@
+   p
+[2026-06-12 19:32:35.705 codex.exe] FAILURE: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+@'
+*** Begin Patch
+*** Update File: src/usagePanel.ts
+@@
+   p (exit code 1)
+[2026-06-12 19:32:55.107 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+$p='src\usagePanel.ts'; $text=Get-Content $p -Raw; $start=$te
+[2026-06-12 19:32:55.658 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+$p='src\usagePanel.ts'; $text=Get-Content $p -Raw; $start=$te
+[2026-06-12 19:32:59.786 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+npm run compile
+[2026-06-12 19:33:03.698 codex.exe] FAILURE: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+npm run compile (exit code 1)
+[2026-06-12 19:33:07.874 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content src\extension.ts | Select-Object -Index 95..115
+[2026-06-12 19:33:08.434 codex.exe] FAILURE: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content src\extension.ts | Select-Object -Index 95..115 (exit code 1)
+[2026-06-12 19:33:11.320 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content src\extension.ts | Select-Object -Skip 95 -First 
+[2026-06-12 19:33:11.839 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content src\extension.ts | Select-Object -Skip 95 -First 
+[2026-06-12 19:33:17.948 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+$p='src\extension.ts'; $t=Get-Content $p -Raw; $t=$t.Replace(
+[2026-06-12 19:33:18.382 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+$p='src\extension.ts'; $t=Get-Content $p -Raw; $t=$t.Replace(
+[2026-06-12 19:33:22.734 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+npm run compile
+[2026-06-12 19:33:28.285 codex.exe] FAILURE: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+npm run compile (exit code 1)
+[2026-06-12 19:33:31.918 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content src\extension.ts | Select-Object -Skip 100 -First
+[2026-06-12 19:33:32.405 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content src\extension.ts | Select-Object -Skip 100 -First
+[2026-06-12 19:33:38.251 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+@'
+*** Begin Patch
+*** Update File: src/extension.ts
+@@
+     
+[2026-06-12 19:33:38.829 codex.exe] FAILURE: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+@'
+*** Begin Patch
+*** Update File: src/extension.ts
+@@
+      (exit code 1)
+[2026-06-12 19:33:48.064 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+$p='src\extension.ts'; $t=Get-Content $p -Raw; $old=@'
+    co
+[2026-06-12 19:33:48.781 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+$p='src\extension.ts'; $t=Get-Content $p -Raw; $old=@'
+    co
+[2026-06-12 19:33:54.872 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+npm run compile
+[2026-06-12 19:33:58.865 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+npm run compile
+[2026-06-12 19:36:50.769 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content src\extension.ts
+[2026-06-12 19:36:51.177 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content src\extension.ts
+[2026-06-12 19:37:10.316 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+$p='src\extension.ts'; $t=Get-Content $p -Raw; $t=$t.Replace(
+[2026-06-12 19:37:10.761 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+$p='src\extension.ts'; $t=Get-Content $p -Raw; $t=$t.Replace(
+[2026-06-12 19:37:14.485 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+npm run compile
+[2026-06-12 19:37:18.467 codex.exe] FAILURE: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+npm run compile (exit code 1)
+[2026-06-12 19:37:26.470 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content src\extension.ts | Select-Object -First 40
+[2026-06-12 19:37:26.934 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content src\extension.ts | Select-Object -First 40
+[2026-06-12 19:37:46.422 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+$p='src\extension.ts'; $t=Get-Content $p -Raw; $t=$t.Replace(
+[2026-06-12 19:37:46.846 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+$p='src\extension.ts'; $t=Get-Content $p -Raw; $t=$t.Replace(
+[2026-06-12 19:37:51.673 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+npm run compile
+[2026-06-12 19:37:55.717 codex.exe] FAILURE: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+npm run compile (exit code 1)
+[2026-06-12 19:37:59.137 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content src\extension.ts | Select-Object -First 25
+[2026-06-12 19:37:59.630 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content src\extension.ts | Select-Object -First 25
+[2026-06-12 19:38:04.274 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+$p='src\extension.ts'; $t=Get-Content $p -Raw; $t=$t.Replace(
+[2026-06-12 19:38:04.681 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+$p='src\extension.ts'; $t=Get-Content $p -Raw; $t=$t.Replace(
+[2026-06-12 19:38:07.868 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content src\extension.ts | Select-Object -First 25
+[2026-06-12 19:38:08.312 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content src\extension.ts | Select-Object -First 25
+[2026-06-12 19:38:11.835 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+npm run compile
+[2026-06-12 19:38:15.663 codex.exe] FAILURE: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+npm run compile (exit code 1)
+[2026-06-12 19:38:18.700 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content src\extension.ts | Select-Object -Skip 250 -First
+[2026-06-12 19:38:19.170 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content src\extension.ts | Select-Object -Skip 250 -First
+[2026-06-12 19:38:24.345 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+$p='src\extension.ts'; $t=Get-Content $p -Raw; $start=$t.Inde
+[2026-06-12 19:38:24.775 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+$p='src\extension.ts'; $t=Get-Content $p -Raw; $start=$t.Inde
+[2026-06-12 19:38:28.938 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+npm run compile
+[2026-06-12 19:38:32.796 codex.exe] FAILURE: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+npm run compile (exit code 1)
+[2026-06-12 19:38:39.348 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content src\extension.ts | Select-Object -Skip 150 -First
+[2026-06-12 19:38:39.854 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content src\extension.ts | Select-Object -Skip 150 -First
+[2026-06-12 19:38:42.956 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content src\extension.ts | Select-Object -Skip 270 -First
+[2026-06-12 19:38:43.426 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content src\extension.ts | Select-Object -Skip 270 -First
+[2026-06-12 19:38:53.353 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+$p='src\extension.ts'; $t=Get-Content $p -Raw; $t=$t.Replace(
+[2026-06-12 19:38:53.828 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+$p='src\extension.ts'; $t=Get-Content $p -Raw; $t=$t.Replace(
+[2026-06-12 19:38:57.505 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content src\extension.ts
+[2026-06-12 19:38:57.903 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content src\extension.ts
+[2026-06-12 19:41:50.368 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content src\extension.ts
+[2026-06-12 19:41:50.779 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Get-Content src\extension.ts
+[2026-06-12 19:41:55.359 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+@'
+*** Begin Patch
+*** Delete File: src/extension.ts
+*** End 
+[2026-06-12 19:41:55.896 codex.exe] FAILURE: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+@'
+*** Begin Patch
+*** Delete File: src/extension.ts
+*** End  (exit code 1)
+[2026-06-12 19:42:21.770 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+$content = @'
+import * as vscode from "vscode";
+import { setI
+[2026-06-12 19:42:22.176 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+$content = @'
+import * as vscode from "vscode";
+import { setI
+[2026-06-12 19:42:26.736 codex.exe] START: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+npm run compile
+[2026-06-12 19:42:30.795 codex.exe] SUCCESS: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+npm run compile

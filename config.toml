@@ -1,0 +1,34 @@
+model = "gpt-5.5"
+model_provider = "bluepack"
+model_reasoning_effort = "high"
+forced_login_method = "api"
+
+[model_providers.bluepack]
+name = "Bluepack"
+base_url = "https://ai.bluepack.my.id/codex/v1"
+wire_api = "responses"
+env_key = "BLUEPACK_API_KEY"
+
+[profiles.bluepack]
+model = "gpt-5.5"
+model_provider = "bluepack"
+forced_login_method = "api"
+model_reasoning_effort = "high"
+
+[profiles.bluepack.windows]
+sandbox = "unelevated"
+
+[windows]
+sandbox = "unelevated"
+
+[projects.'c:\users\driya']
+trust_level = "trusted"
+
+[projects.'c:\data\code\kbkuu\kbkuu']
+trust_level = "trusted"
+
+[projects.'c:\data\code\claude-usage']
+trust_level = "trusted"
+
+[tui.model_availability_nux]
+"gpt-5.5" = 1

@@ -1,0 +1,83 @@
+[2026-06-12 16:13:24.219 codex.exe] AUDIT: world-writable scan FAILED; cwd="C:\\Users\\driya"; checked=1115; duration_ms=129; flagged:
+ - \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.079 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.082 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.084 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.086 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.088 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.090 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.092 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.094 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.097 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.099 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.101 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.103 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.106 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.108 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.110 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.112 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.115 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.117 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.119 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.121 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.124 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.126 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.128 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.131 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.133 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.135 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.137 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.140 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.143 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.145 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.147 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.149 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.152 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.155 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.157 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.160 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.162 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.165 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.168 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.170 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.173 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.176 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.179 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.182 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.184 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.187 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.190 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.193 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.195 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.198 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.202 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.205 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.207 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.210 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.213 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.216 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.219 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.222 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.225 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.227 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.230 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.233 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.237 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.239 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.242 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.245 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.248 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:13:25.251 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:18:05.219 codex.exe] AUDIT: world-writable scan FAILED; cwd="C:\\Users\\driya"; checked=1111; duration_ms=127; flagged:
+ - \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:21:29.977 codex.exe] AUDIT: world-writable scan FAILED; cwd="C:\\Users\\driya"; checked=1111; duration_ms=190; flagged:
+ - \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:21:49.435 codex.exe] AUDIT: world-writable scan FAILED; cwd="C:\\Windows\\System32"; checked=1106; duration_ms=109; flagged:
+ - \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 16:21:49.462 codex.exe] AUDIT: applied capability deny ACE to \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 19:12:36.037 codex.exe] AUDIT: world-writable scan FAILED; cwd="C:\\Users\\driya"; checked=1149; duration_ms=310; flagged:
+ - \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 19:14:28.933 codex.exe] AUDIT: world-writable scan FAILED; cwd="C:\\Users\\driya"; checked=1151; duration_ms=127; flagged:
+ - \\?\C:\ProgramData\ComposerSetup\bin
+[2026-06-12 19:17:07.003 codex.exe] AUDIT: world-writable scan FAILED; cwd="C:\\Users\\driya"; checked=1147; duration_ms=230; flagged:
+ - \\?\C:\ProgramData\ComposerSetup\bin
